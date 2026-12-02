@@ -1,4 +1,5 @@
 const express = require("express");
+const cors = require("cors");
 require('dotenv').config()
 
 // DB configure //
@@ -11,6 +12,7 @@ const TrainerRoute = require("./routes/trainerRoute");
 const app = express();
 
 app.use(express.json());
+app.use(cors());
 
 connectDB();
 
